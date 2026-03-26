@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+**/build/
+build/
+
+# Local / machine-specific (never commit)
+local.properties
+*.hprof
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.navigation/
+captures/
+
+# Kotlin
+.kotlin/
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+
+# Built artifacts (if ever placed under project tree)
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing (release keys must never be in git)
+*.jks
+*.keystore
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# VS Code / editor (optional local settings)
+.vscode/

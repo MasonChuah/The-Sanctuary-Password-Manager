@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vault_primary">#B3BAF5</color>
+    <color name="vault_surface">#000000</color>
+    <color name="vault_surface_variant">#2C2C2E</color>
+    <color name="vault_surface_card">#1C1C1E</color>
+    <color name="vault_on_surface">#FFFFFF</color>
+    <color name="vault_on_surface_variant">#C7C7CC</color>
+    <color name="vault_primary_soft">#2A2F4A</color>
+    <color name="vault_tertiary_soft">#6FD9C4</color>
+    <color name="vault_delete">#FF8A80</color>
+    <color name="vault_form_card">#252528</color>
+    <color name="vault_input_fill">#3A3A3C</color>
+    <color name="vault_bento_muted">#803A3A3C</color>
+    <color name="vault_security_button_bg">#B3BAF5</color>
+    <color name="vault_security_button_text">#0D143F</color>
+</resources>

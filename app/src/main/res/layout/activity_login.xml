@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/login_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vault_surface"
+    android:paddingHorizontal="24dp"
+    android:paddingVertical="20dp"
+    tools:context=".LoginActivity">
+
+    <View
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:alpha="0.45"
+        android:background="@drawable/bg_glow_primary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:alpha="0.35"
+        android:background="@drawable/bg_glow_tertiary"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/login_brand"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            app:cardBackgroundColor="@color/vault_primary"
+            app:cardCornerRadius="18dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="20dp"
+                android:src="@android:drawable/ic_secure"
+                app:tint="@android:color/white" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="-0.02"
+            android:text="@string/vault_brand"
+            android:textColor="@color/vault_primary"
+            android:textSize="34sp" />
+
+        <TextView
+            android:id="@+id/text_login_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="@string/login_subtitle"
+            android:textColor="@color/vault_on_surface_variant" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/pin_dots_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="26dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/login_brand">
+
+        <View
+            android:id="@+id/pin_dot_1"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginHorizontal="8dp"
+            android:background="@drawable/bg_pin_dot_inactive" />
+
+        <View
+            android:id="@+id/pin_dot_2"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginHorizontal="8dp"
+            android:background="@drawable/bg_pin_dot_inactive" />
+
+        <View
+            android:id="@+id/pin_dot_3"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginHorizontal="8dp"
+            android:background="@drawable/bg_pin_dot_inactive" />
+
+        <View
+            android:id="@+id/pin_dot_4"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:layout_marginHorizontal="8dp"
+            android:background="@drawable/bg_pin_dot_inactive" />
+    </LinearLayout>
+
+    <GridLayout
+        android:id="@+id/pin_pad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:alignmentMode="alignMargins"
+        android:columnCount="3"
+        android:rowCount="4"
+        android:useDefaultMargins="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/pin_dots_container">
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/key_1" style="@style/Vault.PinKeyButton" android:text="1" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/key_2" style="@style/Vault.PinKeyButton" android:text="2" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/key_3" style="@style/Vault.PinKeyButton" android:text="3" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/key_4" style="@style/Vault.PinKeyButton" android:text="4" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/key_5" style="@style/Vault.PinKeyButton" android:text="5" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/key_6" style="@style/Vault.PinKeyButton" android:text="6" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/key_7" style="@style/Vault.PinKeyButton" android:text="7" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/key_8" style="@style/Vault.PinKeyButton" android:text="8" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/key_9" style="@style/Vault.PinKeyButton" android:text="9" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btn_backspace" style="@style/Vault.PinActionButton" android:text="@string/backspace_symbol" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/key_0" style="@style/Vault.PinKeyButton" android:text="0" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btn_clear_pin" style="@style/Vault.PinActionButton" android:text="@string/clear_symbol" />
+    </GridLayout>
+
+    <FrameLayout
+        android:id="@+id/biometric_pulse_container"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="14dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/pin_pad">
+
+        <View
+            android:id="@+id/biometric_pulse_ring"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:background="@drawable/bg_biometric_pulse" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/btn_biometric"
+            android:layout_width="86dp"
+            android:layout_height="86dp"
+            android:layout_gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="@color/vault_surface_card"
+            app:cardCornerRadius="43dp"
+            app:strokeColor="@color/vault_primary_soft"
+            app:strokeWidth="1dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="22dp"
+                android:src="@android:drawable/ic_lock_idle_lock"
+                app:tint="@color/vault_primary" />
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
